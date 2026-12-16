@@ -41,7 +41,7 @@
     <li>Photos you choose to appraise are sent to Google’s Gemini AI service to produce the estimate. We don’t keep copies on any server of ours.</li>
     <li>Your appraisal history is stored only on your device.</li>
     <li>The app shows ads (Google AdMob) and uses Google Firebase for analytics and crash reports.</li>
-    <li>Where the law requires it, we ask for your consent first. You can change your choices any time in <strong>Settings → Privacy options</strong>.</li>
+    <li>Where the law requires it, we ask for your consent first. You can change your choices any time in <strong>Settings → Privacy options</strong> and <strong>Settings → Share usage data</strong>.</li>
     <li>We don’t sell your personal information for money.</li>
   </ul>
 </div>
@@ -78,7 +78,7 @@
 
 <h3>Information stored only on your device</h3>
 <ul>
-  <li>Your appraisal history (photos, estimates and descriptions) and app settings such as your chosen theme. This stays on your device and is not sent to us.</li>
+  <li>Your appraisal history (photos, estimates and descriptions) and app settings such as your chosen theme and whether you share usage data. This stays on your device and is not sent to us.</li>
 </ul>
 
 <h3>Information collected automatically</h3>
@@ -113,10 +113,14 @@
 <p>Learn how Google uses information from apps: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
 <h2 id="analytics">4. Analytics and crash reports</h2>
-<p>We use Google Firebase Analytics to understand how the app is used so we can improve it, and Firebase Crashlytics to find and fix crashes.</p>
+<p>We use Google Firebase Analytics to understand how the app is used so we can improve it, and Firebase Crashlytics to find and fix crashes. We also use Analytics to measure our own ads. We don’t use it to personalise ads. You can turn Analytics off at any time in <strong>Settings → Share usage data</strong>.</p>
 <ul>
-  <li><strong>EEA, UK and Switzerland:</strong> analytics collection starts only after you have answered the consent message, and your choice is passed to Google Analytics. If you don’t consent, Google Analytics receives only limited, cookieless signals (for example, that the app was opened) without the app instance ID or advertising ID, which Google uses for aggregate measurement.</li>
+  <li><strong>EEA, UK and Switzerland:</strong> Analytics starts only if you agree in the consent message. If you don’t, the app sends nothing to Google Analytics.</li>
+  <li><strong>Elsewhere:</strong> Analytics is on unless you turn it off. On phones set to French in Canada, it is off unless you turn it on.</li>
+  <li><strong>iOS:</strong> Analytics data is used to measure our ads only if you allow tracking.</li>
+  <li><strong>Crash reports</strong> are separate and are not affected by this switch. They can include a short record of recent actions in the app, such as that an appraisal was completed and its estimated value.</li>
   <li>Analytics and crash reports are not used to identify you by name. We don’t send them your photos, item names or appraisal descriptions.</li>
+  <li><strong>Older versions:</strong> versions of the app released before the Share usage data setting may still send limited, cookieless signals to Google Analytics after you decline in the consent message, without the app instance ID or advertising ID. Updating the app stops this.</li>
 </ul>
 
 <h2 id="sharing">5. Who we share information with</h2>
@@ -125,8 +129,8 @@
   <tr><th>Provider</th><th>Purpose</th><th>Information</th></tr>
   <tr><td>Google – Gemini API (Firebase AI Logic)</td><td>Producing appraisals</td><td>Photos, details you add, IP address</td></tr>
   <tr><td>Google – AdMob</td><td>Showing and measuring ads</td><td>Advertising ID, IP address, device information, ad interactions</td></tr>
-  <tr><td>Google – Firebase Analytics</td><td>Usage analytics</td><td>App instance ID, usage events, device information, IP address</td></tr>
-  <tr><td>Google – Firebase Crashlytics</td><td>Crash reporting</td><td>Crash details, device information, installation ID</td></tr>
+  <tr><td>Google – Firebase Analytics</td><td>Usage analytics and measuring our ads</td><td>App instance ID, usage events, estimated values, device information, IP address</td></tr>
+  <tr><td>Google – Firebase Crashlytics</td><td>Crash reporting</td><td>Crash details, recent app actions, device information, installation ID</td></tr>
   <tr><td>Google – Firebase App Check, Remote Config</td><td>App security and settings</td><td>App integrity tokens, device information</td></tr>
 </table>
 <p>Google’s privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. We may also disclose information if required by law, or to a successor if the app is sold or transferred.</p>
@@ -134,6 +138,7 @@
 <h2 id="choices">6. Your choices</h2>
 <ul>
   <li><strong>Privacy options:</strong> open <strong>Settings → Privacy options</strong> in the app to review or change your consent or opt-out at any time.</li>
+  <li><strong>Usage data:</strong> turn <strong>Settings → Share usage data</strong> off or on at any time. Your choice is stored on your device.</li>
   <li><strong>Tracking (iOS):</strong> Settings → Privacy &amp; Security → Tracking on your iPhone or iPad.</li>
   <li><strong>Advertising ID (Android):</strong> reset or delete it in your device’s Google or Privacy settings.</li>
   <li><strong>Camera and photos:</strong> change access in your device settings.</li>
@@ -143,7 +148,7 @@
 <h2 id="legal">7. Legal bases (EEA, UK, Switzerland)</h2>
 <ul>
   <li><strong>Performing the service you ask for:</strong> sending your photos to Gemini to produce an appraisal.</li>
-  <li><strong>Consent:</strong> personalised ads, storing or accessing information on your device for advertising, and analytics. You can withdraw consent at any time in Settings → Privacy options; this doesn’t affect processing before you withdrew.</li>
+  <li><strong>Consent:</strong> personalised ads, storing or accessing information on your device for advertising, and analytics. You can withdraw consent at any time in Settings → Privacy options, or for analytics in Settings → Share usage data; this doesn’t affect processing before you withdrew.</li>
   <li><strong>Legitimate interests:</strong> crash reporting, app security and fraud prevention, and showing non-personalised ads to fund the free app.</li>
   <li><strong>Legal obligation:</strong> where we must comply with the law.</li>
 </ul>
@@ -187,6 +192,7 @@
 
 <h2 id="canada">14. Canada</h2>
 <p>We follow Canada’s Personal Information Protection and Electronic Documents Act (PIPEDA) and, for Quebec residents, Quebec’s privacy law. The person responsible for protecting personal information is the owner of Chalupin Software, reachable at <a href="mailto:chalupinsoftware@gmail.com">chalupinsoftware@gmail.com</a>.</p>
+<p>On phones set to French in Canada, analytics is off until you turn it on in Settings → Share usage data.</p>
 
 <h2 id="changes">15. Changes to this policy</h2>
 <p>We may update this policy. The date at the top shows when it last changed. If we make significant changes, we will let you know in the app or on its store listing.</p>
