@@ -78,14 +78,14 @@
 
 <h3>Information stored only on your device</h3>
 <ul>
-  <li>Your appraisal history (photos, estimates and descriptions) and app settings such as your chosen theme and whether you share usage data. This stays on your device and is not sent to us.</li>
+  <li>Your appraisal history (photos, estimates and descriptions) and app settings such as your chosen theme, your currency and whether you share usage data. This stays on your device and is not sent to us. The default currency is picked from your phone’s region setting, which is read on your device only.</li>
 </ul>
 
 <h3>Information collected automatically</h3>
 <ul>
   <li><strong>Device and app information:</strong> device model, operating system, app version, language, and app or installation identifiers.</li>
   <li><strong>Advertising identifier:</strong> your device’s advertising ID (Android) or, if you allow tracking, the IDFA (iOS).</li>
-  <li><strong>Usage information:</strong> which features you use, for example that an appraisal was completed and its estimated value. We do not send item names or the AI’s descriptions to analytics or crash reports.</li>
+  <li><strong>Usage information:</strong> which features you use, for example that an appraisal was completed and its estimated value and currency. We do not send item names or the AI’s descriptions to analytics or crash reports.</li>
   <li><strong>Crash and diagnostic information:</strong> technical details when the app crashes or an error occurs.</li>
   <li><strong>IP address and approximate location:</strong> your IP address is seen by the services the app connects to and may be used to estimate your country or region. The app does not use your device’s GPS location.</li>
   <li><strong>App integrity checks:</strong> Firebase App Check uses Google Play Integrity (Android) or Apple App Attest (iOS) to confirm requests come from the genuine app.</li>
@@ -95,7 +95,7 @@
 <p>The app asks for camera and photo library access only to let you photograph or choose items. You can change these permissions in your device settings.</p>
 
 <h2 id="ai">2. How the AI appraisal works</h2>
-<p>When you request an appraisal, the photos and any details you added are sent to Google’s Gemini API (through Google Firebase AI Logic). Gemini analyses them and returns an estimated value and description, which the app shows you and saves on your device.</p>
+<p>When you request an appraisal, the photos, any details you added, the app’s language and your chosen currency are sent to Google’s Gemini API (through Google Firebase AI Logic). Gemini analyses them and returns an estimated value and description, which the app shows you and saves on your device.</p>
 <ul>
   <li>We use the paid tier of the Gemini API. Under Google’s terms for that tier, Google does not use your photos or the results to improve its products. Google may keep them for a limited time to detect abuse and comply with law.</li>
   <li>We do not store your photos on our own servers. We have none.</li>
@@ -127,9 +127,9 @@
 <p>We share information only with the service providers that run parts of the app:</p>
 <table>
   <tr><th>Provider</th><th>Purpose</th><th>Information</th></tr>
-  <tr><td>Google – Gemini API (Firebase AI Logic)</td><td>Producing appraisals</td><td>Photos, details you add, IP address</td></tr>
+  <tr><td>Google – Gemini API (Firebase AI Logic)</td><td>Producing appraisals</td><td>Photos, details you add, app language, currency, IP address</td></tr>
   <tr><td>Google – AdMob</td><td>Showing and measuring ads</td><td>Advertising ID, IP address, device information, ad interactions</td></tr>
-  <tr><td>Google – Firebase Analytics</td><td>Usage analytics and measuring our ads</td><td>App instance ID, usage events, estimated values, device information, IP address</td></tr>
+  <tr><td>Google – Firebase Analytics</td><td>Usage analytics and measuring our ads</td><td>App instance ID, usage events, estimated values and their currencies, device information, IP address</td></tr>
   <tr><td>Google – Firebase Crashlytics</td><td>Crash reporting</td><td>Crash details, recent app actions, device information, installation ID</td></tr>
   <tr><td>Google – Firebase App Check, Remote Config</td><td>App security and settings</td><td>App integrity tokens, device information</td></tr>
 </table>
